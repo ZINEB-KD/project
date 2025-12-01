@@ -1,0 +1,197 @@
+
+
+    .LOGO{
+        
+        float: left;
+        font-size: 50px;
+        padding: 0%;
+        margin-top: -1px;
+  
+       }
+    
+
+
+nav{
+    height: 100px ;
+    background-color:rgba(255, 153, 0, 0.404);
+    width: 100%;
+    display: flex;  
+
+}
+
+.nav-links{
+    display: flex;
+    justify-content: flex-end; /* Changed from space-between */
+    align-items: center;
+    width: 100%;
+    padding: 0; /* Remove horizontal padding */
+    float: right;
+}
+
+li a {
+ 
+  color: black;
+  font-size: 20px;
+  display: inline-block;
+  padding: 0 35px; /* Reduce padding for less space */
+}
+
+ .petit-paragraphe{
+    color:rgb(62, 36, 2);
+    text-align: center;
+    margin-top: 50px;
+    font-size: 20px;
+}
+
+
+.button1{
+    border-radius: 100%;
+    background:rgb(255, 189, 47) ;
+    color: black;
+    float: right;
+    padding: 7px;
+    margin-top: 15px;
+    border: solide black;
+   
+}
+.alpha{
+    padding: 150px; 
+    text-align: center;
+}
+
+
+.image1{
+    height: 600px;
+    background-image: url(deco2.jpg);
+    background-size: cover;       
+    background-repeat: no-repeat; 
+    background-position: center; 
+    background-attachment: fixed;
+   
+}
+body{
+    
+    margin: 0;
+    padding: 0;
+    background-color: bisque;
+    
+   
+   
+}
+.title2{
+    text-align: center;
+    color: black;
+    margin-top: 25px;
+    font-size: 25px;
+   
+}
+
+
+.para2{
+    max-width: 55%;
+    font-size: 16px;
+    line-height: 1.4;
+    margin-left: 20px;
+}
+.image2{
+    width: 40%;
+    height: 500px;
+    float:  right;
+    margin-top: auto;
+    margin-left: 10px;
+    padding-top: auto;
+    position: absolute;
+    top: 780px;
+    right: 0;
+}
+
+.boxtext{
+    width: 400px;
+    height: 470px;
+    background-color: gold;
+    margin-top: 40px;
+   margin-right: 50px;
+    margin-left: auto;
+    padding: 20px;
+    box-shadow: 0px 0px 10px #ccc;
+    overflow: auto;
+}
+
+.image3{
+    width: 60%;
+    height: 500px;
+    float:  left;
+    margin-top: auto;
+    margin-right: 590px;
+    padding-top: auto;
+    margin-top: auto;
+    margin-left: 20px;
+    position: absolute;
+    top: 1340px;
+    right: 0;
+}
+
+.title3{
+    margin-top: 70px;
+    font-size:30px;
+    text-align: center;
+     background-color:olivedrab;
+
+}
+.d{
+    width: 25%;
+    height: 300px;
+    float: left;
+    padding: 15px;
+    margin-right: 70px;
+    background-color:#ccc;
+    overflow: auto;
+   
+
+
+
+}
+.d:hover{
+   background-color: sienna;
+}
+.h5{
+    font-size: 30px;
+    text-align: center;
+}
+.h6{
+    margin-top: 90px;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 9px;
+    color: black;
+
+}
+.button3{
+    border-radius: 100%;
+    color: whitesmoke;
+    background-color: brown;
+    text-align: whitesmoke;
+    padding-right: 30px;
+    padding: 9px;
+    margin-top: 15px;
+    margin-left: 100px;
+
+}
+.formulaire{
+ width: 35px; 
+ float: left;
+ margin-left: 60px;
+}
+.maps{
+    margin-left: 400px;
+}
+footer{
+    background-color: orange;
+    padding-top: 3px;
+}
+.lastpara{
+    color: bisque;
+    text-align: center;
+    padding-bottom: 17px;
+}
+
